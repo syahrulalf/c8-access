@@ -1,0 +1,47 @@
+{
+    "swap": {
+        "enabled": true,
+        "rounds": 1000,
+        "delay_seconds": 5,
+        "min_amount": 27,
+        "cc_reserve": 0.1,
+        "waiting_balance_threshold": 27,
+        "pair_a": {
+            "chain": "CC",
+            "asset": "0x0",
+            "label": "CC (Amulet)"
+        },
+        "pair_b": {
+            "chain": "CC",
+            "asset": "USDCX",
+            "label": "USDCX"
+        }
+    },
+    "background_refresh": {
+        "enabled": true,
+        "interval_seconds": 60
+    },
+    "retry": {
+        "rate_limit_delays": [
+            15,
+            30,
+            60
+        ],
+        "server_rejected_delays": [
+            15,
+            30,
+            60
+        ]
+    },
+    "api": {
+        "backend_url": "https://wallet-backend.main.digik.cantor8.tech/api",
+        "swap_url": "https://api.vectornine.tech",
+        "exchange_url": "https://exchange.cantor8.tech"
+    },
+    "stagger_delay_seconds": 3,
+    "derivation": {
+        "path_prefix": "m/501'/800245900'/0'",
+        "path_suffix": "0'",
+        "key_count": 20
+    }
+}
